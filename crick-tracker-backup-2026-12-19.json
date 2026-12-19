@@ -1,0 +1,21 @@
+{
+ "app": "crick-tracker",
+ "kind": "full",
+ "version": 1,
+ "exportedAt": "2026-12-19T16:28:51.805Z",
+ "data": {
+  "tournaments": [
+   {
+    "id": "q1f0mpbm7bql",
+    "name": "Kandikere Premier League (KPL)",
+    "location": "Sri RenukaYellamaDevi Ground, Kandikere",
+    "passHash": "52dbe4b992fe16f1",
+    "createdAt": 1797696705837,
+    "updatedAt": 1797696705837,
+    "teams": [],
+    "players": [],
+    "matches": []
+   }
+  ]
+ }
+}
