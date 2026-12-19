@@ -2,18 +2,117 @@
  "app": "crick-tracker",
  "kind": "full",
  "version": 1,
- "exportedAt": "2026-12-19T16:43:16.191Z",
+ "exportedAt": "2026-12-19T17:13:01.848Z",
  "data": {
   "tournaments": [
    {
-    "id": "q1f0mpbm7bql",
+    "id": "ji9a031nyjtf",
     "name": "Kandikere Premier League (KPL)",
-    "location": "Sri RenukaYellamaDevi Ground, Kandikere",
+    "location": "Kandikere",
     "passHash": "52dbe4b992fe16f1",
-    "createdAt": 1797696705837,
-    "updatedAt": 1797696705837,
-    "teams": [],
-    "players": [],
+    "createdAt": 1797699655635,
+    "updatedAt": 1797700269701,
+    "teams": [
+     {
+      "id": "x6qutq8o8fgb",
+      "name": "Sri Renukambha Royals",
+      "tag": "SRR",
+      "color": "#0b7a43",
+      "captainId": "7ahuk47o8tqh"
+     }
+    ],
+    "players": [
+     {
+      "id": "7ahuk47o8tqh",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Shivu",
+      "role": "All-rounder"
+     },
+     {
+      "id": "o8wf43xo91cp",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Ajay",
+      "role": "All-rounder"
+     },
+     {
+      "id": "dnr0j8io97ut",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Siddu",
+      "role": "Bowler"
+     },
+     {
+      "id": "lbuoj83o9ifd",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Pavan KY",
+      "role": "All-rounder"
+     },
+     {
+      "id": "m8rfnbeo9p6v",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Aakash",
+      "role": "All-rounder"
+     },
+     {
+      "id": "s0umci9o9w0p",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Vijay",
+      "role": "All-rounder"
+     },
+     {
+      "id": "hwx3tjco9zvy",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Punith",
+      "role": "All-rounder"
+     },
+     {
+      "id": "ufj7gkloa690",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Yogesh",
+      "role": "All-rounder"
+     },
+     {
+      "id": "f1zfhiroaf1s",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Darshan Bhanva",
+      "role": "All-rounder"
+     },
+     {
+      "id": "0wk1anroajq7",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Aadil",
+      "role": "All-rounder"
+     },
+     {
+      "id": "93n94wtoarp3",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Harsha",
+      "role": "All-rounder"
+     },
+     {
+      "id": "eo1ftidoaw33",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Tharun",
+      "role": "All-rounder"
+     },
+     {
+      "id": "t6jhhnxob241",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Aarman",
+      "role": "All-rounder"
+     },
+     {
+      "id": "fgusf2kob7tv",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Abhi",
+      "role": "All-rounder"
+     },
+     {
+      "id": "a2ld4c5obkhz",
+      "teamId": "x6qutq8o8fgb",
+      "name": "Tabark Tabbu",
+      "role": "All-rounder"
+     }
+    ],
     "matches": []
    }
   ]
